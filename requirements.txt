@@ -1,0 +1,4 @@
+Flask>=3.0
+firebase-admin>=6.5
+google-genai>=0.3
+gunicorn>=22.0
